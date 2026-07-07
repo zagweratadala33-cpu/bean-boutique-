@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bean Boutique // Cart</title>
+    <meta name="description" content="Review your coffee and equipment selections before checkout at Bean Boutique.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@300;400;500;600;700;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+
+<header>
+    <div class="header-inner">
+        <a href="index.html" class="logo">Bean <span>Boutique</span></a>
+        <button class="hamburger" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="coffee-selection.html">Coffee</a>
+            <a href="brewing-equipment.html">Equipment</a>
+            <a href="shopping-cart.html">Cart <span id="cart-count">0</span></a>
+            <a href="events.html">Events</a>
+            <a href="offers.html">Offers</a>
+        </nav>
+    </div>
+</header>
+
+<section id="main" class="page-hero">
+    <div class="container">
+        <p class="page-label">Order</p>
+        <h1>Shopping cart</h1>
+        <p>Review your selections before checkout.</p>
+    </div>
+</section>
+
+<section class="cart-page">
+    <div class="container">
+        <div class="cart-layout">
+
+            <div>
+                <div id="cart-empty" class="cart-empty">
+                    <h2>Cart is empty</h2>
+                    <p>Browse our coffee selection to get started.</p>
+                    <a href="coffee-selection.html" class="btn">Shop coffee</a>
+                </div>
+
+                <div id="cart-items-container" class="cart-items"></div>
+            </div>
+
+            <div id="cart-summary-block">
+                <div class="cart-summary">
+                    <h3>Order summary</h3>
+                    <div id="cart-summary"></div>
+                    <a href="#" class="btn btn-accent js-checkout">Checkout</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="footer-grid">
+        <div class="footer-col">
+            <h4>[ Bean Boutique ]</h4>
+            <p>Specialty coffee roastery based in Lilongwe, Malawi. Ethically sourced, freshly roasted, community-driven.</p>
+            <div class="footer-legal">
+                <a href="#">Privacy policy</a>
+                <a href="#">Terms of service</a>
+            </div>
+        </div>
+        <div class="footer-col">
+            <h4>[ Navigation ]</h4>
+            <a href="coffee-selection.html">Coffee</a>
+            <a href="brewing-equipment.html">Equipment</a>
+            <a href="shopping-cart.html">Cart</a>
+            <a href="events.html">Events</a>
+            <a href="offers.html">Offers</a>
+        </div>
+        <div class="footer-col">
+            <h4>[ Contact ]</h4>
+            <p>Area 10, Lilongwe, Malawi</p>
+            <p>hello@beanboutique.mw</p>
+            <p>+265 1 234 567</p>
+            <p class="footer-hours">Mon-Fri · 8-4</p>
+            <p class="footer-hours">Sat-Sun · 9-5</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2026 Bean Boutique &middot; All rights reserved</p>
+    </div>
+</footer>
+
+<script src="js/scripts.js"></script>
+</body>
+</html>

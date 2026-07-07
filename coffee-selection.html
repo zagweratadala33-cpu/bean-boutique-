@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bean Boutique // Coffee</title>
+    <meta name="description" content="Explore our range of single-origin coffees and signature blends. Ethically sourced, freshly roasted in Lilongwe, Malawi.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@300;400;500;600;700;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+
+<header>
+    <div class="header-inner">
+        <a href="index.html" class="logo">Bean <span>Boutique</span></a>
+        <button class="hamburger" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="coffee-selection.html">Coffee</a>
+            <a href="brewing-equipment.html">Equipment</a>
+            <a href="shopping-cart.html">Cart <span id="cart-count">0</span></a>
+            <a href="events.html">Events</a>
+            <a href="offers.html">Offers</a>
+        </nav>
+    </div>
+</header>
+
+<section id="main" class="page-hero">
+    <div class="container">
+        <p class="page-label">Our range</p>
+        <h1>Our coffee</h1>
+        <p>Single origins and signature blends, with tasting notes and brew methods for every palate.</p>
+        <div class="search-bar">
+            <input type="text" id="coffee-search" placeholder="Search by name, origin or flavour" aria-label="Search coffee products">
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="coffee-grid">
+            <div class="coffee-card">
+                <img src="https://picsum.photos/seed/coffee1/400/260" alt="Ethiopian Yirgacheffe">
+                <div class="coffee-card-body">
+                    <span class="tag">Single origin</span>
+                    <h3>Ethiopian Yirgacheffe</h3>
+                    <p>Washed and light-roasted for clarity.</p>
+                    <p class="tasting-note">Floral / Citrus / Blueberry</p>
+                    <p class="brew-method">Best brewed: Pour over</p>
+                    <p class="price">$14.50</p>
+                    <button class="btn btn-accent btn-sm add-to-cart" data-id="coffee1" data-name="Ethiopian Yirgacheffe" data-price="14.50" data-image="https://picsum.photos/seed/coffee1/400/260">Add to cart</button>
+                </div>
+            </div>
+            <div class="coffee-card">
+                <img src="https://picsum.photos/seed/coffee2/400/260" alt="Colombian Supremo">
+                <div class="coffee-card-body">
+                    <span class="tag">Single origin</span>
+                    <h3>Colombian Supremo</h3>
+                    <p>Medium-roasted with a creamy body.</p>
+                    <p class="tasting-note">Caramel / Nutty / Chocolate</p>
+                    <p class="brew-method">Best brewed: French press</p>
+                    <p class="price">$13.00</p>
+                    <button class="btn btn-accent btn-sm add-to-cart" data-id="coffee2" data-name="Colombian Supremo" data-price="13.00" data-image="https://picsum.photos/seed/coffee2/400/260">Add to cart</button>
+                </div>
+            </div>
+            <div class="coffee-card">
+                <img src="https://picsum.photos/seed/coffee3/400/260" alt="Sumatra Mandheling">
+                <div class="coffee-card-body">
+                    <span class="tag">Single origin</span>
+                    <h3>Sumatra Mandheling</h3>
+                    <p>Dark-roasted, full-bodied and bold.</p>
+                    <p class="tasting-note">Earthy / Spicy / Full-bodied</p>
+                    <p class="brew-method">Best brewed: Espresso</p>
+                    <p class="price">$14.00</p>
+                    <button class="btn btn-accent btn-sm add-to-cart" data-id="coffee3" data-name="Sumatra Mandheling" data-price="14.00" data-image="https://picsum.photos/seed/coffee3/400/260">Add to cart</button>
+                </div>
+            </div>
+            <div class="coffee-card">
+                <img src="https://picsum.photos/seed/coffee4/400/260" alt="Morning Blend">
+                <div class="coffee-card-body">
+                    <span class="tag">Blend</span>
+                    <h3>Morning Blend</h3>
+                    <p>Smooth, balanced, medium-roast.</p>
+                    <p class="tasting-note">Honey / Toast / Milk chocolate</p>
+                    <p class="brew-method">Best brewed: Drip coffee</p>
+                    <p class="price">$11.50</p>
+                    <button class="btn btn-accent btn-sm add-to-cart" data-id="coffee4" data-name="Morning Blend" data-price="11.50" data-image="https://picsum.photos/seed/coffee4/400/260">Add to cart</button>
+                </div>
+            </div>
+            <div class="coffee-card">
+                <img src="https://picsum.photos/seed/coffee5/400/260" alt="Espresso Roast">
+                <div class="coffee-card-body">
+                    <span class="tag">Blend</span>
+                    <h3>Espresso Roast</h3>
+                    <p>Rich, dark crema with deep cocoa notes.</p>
+                    <p class="tasting-note">Dark chocolate / Red berry</p>
+                    <p class="brew-method">Best brewed: Espresso</p>
+                    <p class="price">$12.00</p>
+                    <button class="btn btn-accent btn-sm add-to-cart" data-id="coffee5" data-name="Espresso Roast" data-price="12.00" data-image="https://picsum.photos/seed/coffee5/400/260">Add to cart</button>
+                </div>
+            </div>
+            <div class="coffee-card">
+                <img src="https://picsum.photos/seed/coffee6/400/260" alt="Decaf House">
+                <div class="coffee-card-body">
+                    <span class="tag">Blend</span>
+                    <h3>Decaf House</h3>
+                    <p>Swiss-water processed, same great taste.</p>
+                    <p class="tasting-note">Malt / Biscuit / Smooth finish</p>
+                    <p class="brew-method">Best brewed: Any method</p>
+                    <p class="price">$11.00</p>
+                    <button class="btn btn-accent btn-sm add-to-cart" data-id="coffee6" data-name="Decaf House" data-price="11.00" data-image="https://picsum.photos/seed/coffee6/400/260">Add to cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section plugin-section">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-tag">Community &amp; security</span>
+            <h2>Stay connected, shop with confidence</h2>
+        </div>
+        <div class="plugin-grid">
+            <div class="plugin-card">
+                <h3>Social feed</h3>
+                <div class="placeholder-feed">
+                    <p>Instagram feed</p>
+                    <p class="social-handle">@beanboutique_mw</p>
+                    <p class="social-desc">Behind-the-scenes roasting and events</p>
+                </div>
+            </div>
+            <div class="plugin-card">
+                <h3>Data protection</h3>
+                <div class="trust-badge">
+                    <div class="badge-text">
+                        <h4>Secure checkout</h4>
+                        <p>All transactions encrypted with SSL/TLS 256-bit encryption. We never share your personal data with third parties.</p>
+                    </div>
+                </div>
+                <div class="trust-badge trust-badge-wrap">
+                    <div class="badge-text">
+                        <h4>GDPR compliant</h4>
+                        <p>Your data is stored securely. Request deletion at any time.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="footer-grid">
+        <div class="footer-col">
+            <h4>[ Bean Boutique ]</h4>
+            <p>Specialty coffee roastery based in Lilongwe, Malawi. Ethically sourced, freshly roasted, community-driven.</p>
+            <div class="footer-legal">
+                <a href="#">Privacy policy</a>
+                <a href="#">Terms of service</a>
+            </div>
+        </div>
+        <div class="footer-col">
+            <h4>[ Navigation ]</h4>
+            <a href="coffee-selection.html">Coffee</a>
+            <a href="brewing-equipment.html">Equipment</a>
+            <a href="shopping-cart.html">Cart</a>
+            <a href="events.html">Events</a>
+            <a href="offers.html">Offers</a>
+        </div>
+        <div class="footer-col">
+            <h4>[ Contact ]</h4>
+            <p>Area 10, Lilongwe, Malawi</p>
+            <p>hello@beanboutique.mw</p>
+            <p>+265 1 234 567</p>
+            <p class="footer-hours">Mon-Fri · 8-4</p>
+            <p class="footer-hours">Sat-Sun · 9-5</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2026 Bean Boutique &middot; All rights reserved</p>
+    </div>
+</footer>
+
+<script src="js/scripts.js"></script>
+</body>
+</html>
