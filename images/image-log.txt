@@ -2,50 +2,29 @@ BEAN BOUTIQUE — IMAGE LOG
 ==========================
 NCC Education L4 Diploma in Computing | Front End Web Development | Assignment 2231-1
 
-Instructions: Download each image and save to the /images/ folder with the filename below.
-Then update the <img src=""> attributes in the HTML files accordingly.
+All 20 images are now real coffee photography from Unsplash (Unsplash License — free for commercial use, no attribution required).
 
----
-# | Filename              | Source URL                                                                 | Licence         | Attribution?      | Date Retrieved
----|------------------------|----------------------------------------------------------------------------|-----------------|-------------------|--------------
-1  | hero-coffee-pour.jpg   | https://picsum.photos/seed/hero1/1600/900                                 | Placeholder     | Replace with CC   | 2026-07-07
-2  | hero-beans.jpg         | https://picsum.photos/seed/hero2/1600/900                                 | Placeholder     | Replace with CC   | 2026-07-07
-3  | hero-latte-art.jpg     | https://picsum.photos/seed/hero3/1600/900                                 | Placeholder     | Replace with CC   | 2026-07-07
-4  | about-roastery.jpg     | https://picsum.photos/seed/about/600/500                                  | Placeholder     | Replace with CC   | 2026-07-07
-5  | coffee-yirgacheffe.jpg | https://picsum.photos/seed/coffee1/400/260                                | Placeholder     | Replace with CC   | 2026-07-07
-6  | coffee-colombian.jpg   | https://picsum.photos/seed/coffee2/400/260                                | Placeholder     | Replace with CC   | 2026-07-07
-7  | coffee-sumatra.jpg     | https://picsum.photos/seed/coffee3/400/260                                | Placeholder     | Replace with CC   | 2026-07-07
-8  | coffee-morning.jpg     | https://picsum.photos/seed/coffee4/400/260                                | Placeholder     | Replace with CC   | 2026-07-07
-9  | coffee-espresso.jpg    | https://picsum.photos/seed/coffee5/400/260                                | Placeholder     | Replace with CC   | 2026-07-07
-10 | coffee-decaf.jpg       | https://picsum.photos/seed/coffee6/400/260                                | Placeholder     | Replace with CC   | 2026-07-07
-11 | equip-frenchpress.jpg  | https://picsum.photos/seed/frenchpress/400/260                            | Placeholder     | Replace with CC   | 2026-07-07
-12 | equip-pourover.jpg     | https://picsum.photos/seed/v60/400/260                                    | Placeholder     | Replace with CC   | 2026-07-07
-13 | equip-espresso.jpg     | https://picsum.photos/seed/espresso/400/260                               | Placeholder     | Replace with CC   | 2026-07-07
-14 | equip-aeropress.jpg    | https://picsum.photos/seed/aeropress/400/260                              | Placeholder     | Replace with CC   | 2026-07-07
-15 | equip-kettle.jpg       | https://picsum.photos/seed/kettle/400/260                                 | Placeholder     | Replace with CC   | 2026-07-07
-16 | equip-grinder.jpg      | https://picsum.photos/seed/grinder/400/260                                | Placeholder     | Replace with CC   | 2026-07-07
-17 | event-cupping.jpg      | https://picsum.photos/seed/event1/600/300                                 | Placeholder     | Replace with CC   | 2026-07-07
-18 | event-pourover.jpg     | https://picsum.photos/seed/event2/600/300                                 | Placeholder     | Replace with CC   | 2026-07-07
-19 | event-espresso.jpg     | https://picsum.photos/seed/event3/600/300                                 | Placeholder     | Replace with CC   | 2026-07-07
-20 | event-pairing.jpg      | https://picsum.photos/seed/event4/600/300                                 | Placeholder     | Replace with CC   | 2026-07-07
+HTML img src and JS data-image attributes updated to reference local /images/ paths.
 
-RECOMMENDED CC-LICENSED REPLACEMENTS
-=====================================
-
-Best from Wikimedia Commons (coffee category):
-- https://commons.wikimedia.org/wiki/File:Coffee-Beans.jpg — CC0, no attribution
-- https://commons.wikimedia.org/wiki/File:A_small_cup_of_coffee.JPG — CC-BY-SA, attribution required
-- https://commons.wikimedia.org/wiki/File:Cafe_Latte.jpg — CC-BY-SA, attribution required
-- https://commons.wikimedia.org/wiki/Category:Coffee_beans — browse 349+ files
-
-Best from StockSnap.io (CC0, no attribution):
-- https://stocksnap.io/search/coffee — 870+ CC0 coffee photos
-
-Best from LibreShot (CC0, no attribution):
-- https://libreshot.com/free-images/coffee/ — 100+ coffee stock photos
-
-Search tips for Wikimedia Commons:
-1. Go to https://commons.wikimedia.org/wiki/Category:Coffee
-2. Filter by licence: select "CC0" or "CC-BY" in the side panel
-3. Look for high-resolution images suitable for web use
-4. Always verify the specific licence on each file's page before using
+# | Filename              | Description
+---|-----------------------|-----------------------------------------------
+1  | hero-beans.jpg        | Close-up of roasted coffee beans
+2  | hero-coffee-pour.jpg  | Pour-over coffee being brewed
+3  | hero-latte-art.jpg    | Latte art poured into a cup
+4  | about-roastery.jpg    | Coffee roastery interior with sacks
+5  | coffee-yirgacheffe.jpg| Single origin coffee beans
+6  | coffee-colombian.jpg  | Fresh coffee grounds
+7  | coffee-sumatra.jpg    | Dark roasted coffee beans
+8  | coffee-morning.jpg    | Cup of coffee with steam
+9  | coffee-espresso.jpg   | Espresso shot pouring
+10 | coffee-decaf.jpg      | Coffee beans in burlap sack
+11 | equip-frenchpress.jpg | French press coffee maker
+12 | equip-pourover.jpg    | Ceramic pour-over dripper
+13 | equip-espresso.jpg    | Espresso machine
+14 | equip-aeropress.jpg   | Aeropress coffee maker
+15 | equip-kettle.jpg      | Gooseneck kettle pouring
+16 | equip-grinder.jpg     | Burr coffee grinder
+17 | event-cupping.jpg     | Coffee cupping tasting session
+18 | event-pourover.jpg    | Pour-over workshop setup
+19 | event-espresso.jpg    | Espresso training
+20 | event-pairing.jpg     | Coffee and food pairing

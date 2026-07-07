@@ -674,8 +674,14 @@ footer {
     border: 1px solid var(--accent);
     padding: 3px 10px;
     margin-bottom: 12px;
+    margin-right: 4px;
     text-transform: uppercase;
     border-radius: var(--radius-sm);
+}
+
+.coffee-card-body .tag-roast {
+    color: var(--text-secondary);
+    border-color: var(--border-color);
 }
 
 .coffee-card-body h3 {
