@@ -266,7 +266,13 @@ header {
     display: flex;
     align-items: center;
     gap: 12px;
-    margin-left: 28px;
+    margin-left: auto;
+}
+
+@media (min-width: 769px) {
+    .header-actions {
+        margin-left: 28px;
+    }
 }
 
 .cart-icon {
