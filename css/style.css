@@ -181,7 +181,6 @@ header {
 .header-inner {
     display: flex;
     align-items: center;
-    justify-content: space-between;
     max-width: 1200px;
     margin: 0 auto;
     padding: 18px 24px;
@@ -203,6 +202,8 @@ header {
     display: flex;
     gap: 28px;
     align-items: center;
+    flex: 1;
+    justify-content: flex-end;
 }
 
 .nav-links a {
@@ -254,20 +255,44 @@ header {
     transition: all 0.2s ease;
 }
 
+.cart-link {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 2px;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-left: 28px;
+}
+
+.cart-icon {
+    display: block;
+    vertical-align: middle;
+}
+
 #cart-count {
     display: none;
-    font-size: 0.6rem;
+    font-size: 0.55rem;
     background: var(--accent);
     color: #fff;
-    padding: 2px 6px;
-    margin-left: 4px;
-    vertical-align: middle;
+    padding: 1px 5px;
+    min-width: 16px;
+    text-align: center;
     font-weight: 700;
     border-radius: 2px;
+    line-height: 1.4;
 }
 
 #cart-count.visible {
-    display: inline;
+    display: inline-block;
+}
+
+.cart-items-empty {
+    display: none;
 }
 
 .hero {

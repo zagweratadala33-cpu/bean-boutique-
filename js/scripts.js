@@ -155,6 +155,11 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     }
 
+    /* ---- MWK formatter ---- */
+    function formatMWK(amount) {
+        return 'MWK ' + Math.round(amount).toLocaleString('en-US');
+    }
+
     /* ---- Shopping Cart ---- */
     var cart = {
         items: JSON.parse(localStorage.getItem('beanCart')) || [],
@@ -244,7 +249,7 @@ document.addEventListener('DOMContentLoaded', function() {
                             '<h4>' + item.name + '</h4>' +
                             '<p>Qty: ' + item.quantity + '</p>' +
                             '</div>' +
-                            '<div class="cart-item-price">£' + (item.price * item.quantity).toFixed(2) + '</div>' +
+                            '<div class="cart-item-price">' + formatMWK(item.price * item.quantity) + '</div>' +
                             '<button class="cart-item-remove" data-id="' + item.id + '">&times;</button>';
                         cartContainer.appendChild(div);
                     });
@@ -259,9 +264,10 @@ document.addEventListener('DOMContentLoaded', function() {
 
             if (cartSummary) {
                 var subtotal = this.getTotal();
-                cartSummary.innerHTML = '<div class="cart-summary-row"><span>Subtotal</span><span>£' + subtotal.toFixed(2) + '</span></div>' +
-                    '<div class="cart-summary-row"><span>Shipping</span><span>£3.50</span></div>' +
-                    '<div class="cart-summary-total"><span>Total</span><span>£' + (subtotal + 3.50).toFixed(2) + '</span></div>';
+                var shipping = 6000;
+                cartSummary.innerHTML = '<div class="cart-summary-row"><span>Subtotal</span><span>' + formatMWK(subtotal) + '</span></div>' +
+                    '<div class="cart-summary-row"><span>Shipping</span><span>' + formatMWK(shipping) + '</span></div>' +
+                    '<div class="cart-summary-total"><span>Total</span><span>' + formatMWK(subtotal + shipping) + '</span></div>';
             }
         },
 
