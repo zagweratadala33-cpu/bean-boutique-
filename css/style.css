@@ -339,7 +339,7 @@ header {
     left: 0;
     width: 100%;
     height: 100%;
-    background: rgba(245, 240, 232, 0.85);
+    background: rgba(255, 255, 255, 0.332);
     z-index: 1;
 }
 
@@ -353,7 +353,7 @@ header {
     font-family: var(--font-mono);
     font-size: 0.7rem;
     letter-spacing: 0.2em;
-    color: var(--accent);
+    color: black;
     margin-bottom: 24px;
     text-transform: uppercase;
 }
@@ -370,8 +370,9 @@ header {
 .hero-content p {
     font-family: var(--font-body);
     font-size: 1.05rem;
+    font-family: var(--font-body);
     line-height: 1.6;
-    color: var(--text-secondary);
+    color: var(--text-primary);
     margin-bottom: 36px;
     max-width: 560px;
     margin-left: auto;
