@@ -1049,6 +1049,14 @@ footer {
     transition: transform 0.25s ease, box-shadow 0.25s ease;
     position: relative;
     border-radius: var(--radius);
+    display: flex;
+    flex-direction: column;
+}
+
+.offer-card .btn {
+    margin-top: auto;
+    padding: 10px 14px;
+    align-self: center;
 }
 
 .offer-card:hover {
